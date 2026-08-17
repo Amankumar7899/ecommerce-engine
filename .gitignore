@@ -1,26 +1,5 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environment
 venv/
-env/
-ENV/
-
-# Instance folder (Flask)
-instance/
-
-# Environment files
+__pycache__/
+*.db
 .env
-.env.local
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+instance/
